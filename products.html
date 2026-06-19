@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organic Farm Products</title>
+  <link rel="stylesheet" href="products.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">
+    <img src="logoo1_11zon.webp" alt="Organic Farm Logo">
+  </a>
+
+  <nav id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="products.html" class="active">Products</a>
+    <a href="Blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html" class="login-btn">Login</a>
+  </nav>
+
+  <div class="menu" onclick="toggleMenu()">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h4><i class="fa-solid fa-basket-shopping"></i> Fresh Organic Products</h4>
+    <h1>Healthy Products From <span>Our Farm</span></h1>
+    <p>Shop fresh vegetables, fruits, rice, honey, seeds, milk and natural spices directly from organic farms.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </div>
+</section>
+
+<section class="category-section">
+  <div class="category-card">
+    <i class="fa-solid fa-carrot"></i>
+    <h3>Vegetables</h3>
+    <p>Fresh daily harvest</p>
+  </div>
+
+  <div class="category-card">
+    <i class="fa-solid fa-apple-whole"></i>
+    <h3>Fruits</h3>
+    <p>Seasonal and natural</p>
+  </div>
+
+  <div class="category-card">
+    <i class="fa-solid fa-bowl-rice"></i>
+    <h3>Grains</h3>
+    <p>Rice and pulses</p>
+  </div>
+
+  <div class="category-card">
+    <i class="fa-solid fa-jar"></i>
+    <h3>Honey</h3>
+    <p>Pure farm honey</p>
+  </div>
+</section>
+
+<section class="products-section" id="products">
+  <span class="small-title">Our Products</span>
+  <h2>Shop Organic Products</h2>
+  <p class="subtitle">Fresh, healthy and chemical-free products for your family.</p>
+
+  <div class="filter-buttons">
+    <button class="active" onclick="filterProducts('all', this)">All</button>
+    <button onclick="filterProducts('vegetables', this)">Vegetables</button>
+    <button onclick="filterProducts('fruits', this)">Fruits</button>
+    <button onclick="filterProducts('grains', this)">Grains</button>
+    <button onclick="filterProducts('daily', this)">Daily</button>
+  </div>
+
+  <div class="product-grid">
+    <div class="product-card vegetables">
+      <span class="tag">Fresh</span>
+      <img src="veg1_11zon.webp" alt="">
+      <div class="product-content">
+        <h3>Organic Vegetables</h3>
+        <p>Fresh mixed vegetables for daily healthy food.</p>
+        <div class="price">₹299 <small>/ Basket</small></div>
+        <button onclick="addToCart('Organic Vegetables', 299)">Add To Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card fruits">
+      <span class="tag">Seasonal</span>
+      <img src="fruit1_11zon.webp" alt="">
+      <div class="product-content">
+        <h3>Fresh Fruits</h3>
+        <p>Natural seasonal fruits full of taste and nutrition.</p>
+        <div class="price">₹399 <small>/ Box</small></div>
+        <button onclick="addToCart('Fresh Fruits', 399)">Add To Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card grains">
+      <span class="tag">Best</span>
+      <img src="different-rice-_11zon.webp" alt="">
+      <div class="product-content">
+        <h3>Organic Rice</h3>
+        <p>Pure farm rice for healthy family meals.</p>
+        <div class="price">₹899 <small>/ 10kg</small></div>
+        <button onclick="addToCart('Organic Rice', 899)">Add To Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card daily">
+      <span class="tag">Natural</span>
+      <img src="mixed-spices-_11zon.webp" alt="">
+      <div class="product-content">
+        <h3>Natural Spices</h3>
+        <p>Fresh spices with natural aroma and taste.</p>
+        <div class="price">₹199 <small>/ Pack</small></div>
+        <button onclick="addToCart('Natural Spices', 199)">Add To Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card daily">
+      <span class="tag">Pure</span>
+      <img src="honey_11zon.webp" alt="">
+      <div class="product-content">
+        <h3>Farm Honey</h3>
+        <p>Pure natural honey from organic farm bees.</p>
+        <div class="price">₹249 <small>/ Bottle</small></div>
+        <button onclick="addToCart('Farm Honey', 249)">Add To Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card vegetables">
+      <span class="tag">Healthy</span>
+      <img src="greens_11zon.webp" alt="">
+      <div class="product-content">
+        <h3>Leafy Greens</h3>
+        <p>Fresh spinach, coriander and green leafy items.</p>
+        <div class="price">₹99 <small>/ Bundle</small></div>
+        <button onclick="addToCart('Leafy Greens', 99)">Add To Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card daily">
+      <span class="tag">Fresh</span>
+      <img src="milk_11zon.webp" alt="">
+      <div class="product-content">
+        <h3>Farm Milk</h3>
+        <p>Fresh and natural milk from healthy farm cows.</p>
+        <div class="price">₹80 <small>/ Liter</small></div>
+        <button onclick="addToCart('Farm Milk', 80)">Add To Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card grains">
+      <span class="tag">Organic</span>
+      <img src="seeds_11zon.webp" alt="">
+      <div class="product-content">
+        <h3>Organic Seeds</h3>
+        <p>Quality organic seeds for farming and gardening.</p>
+        <div class="price">₹149 <small>/ Pack</small></div>
+        <button onclick="addToCart('Organic Seeds', 149)">Add To Cart</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cart-section">
+  <span class="small-title">Your Cart</span>
+  <h2>Selected Products</h2>
+
+  <div class="cart-box">
+    <ul id="cartItems">
+      <li>No products added yet.</li>
+    </ul>
+
+    <div class="cart-total">
+      Total: ₹<span id="totalPrice">0</span>
+    </div>
+
+    <button class="checkout-btn" onclick="checkout()">Checkout</button>
+  </div>
+</section>
+
+<section class="offer-section">
+  <div class="offer-content">
+    <h2>Weekly Organic Family Pack</h2>
+    <p>Get vegetables, fruits, rice, honey and greens in one healthy organic pack.</p>
+    <h3>Starting From ₹1499</h3>
+    <a href="#products" class="btn">Explore Products</a>
+  </div>
+</section>
+
+<section class="why-section">
+  <span class="small-title">Why Buy From Us?</span>
+  <h2>Fresh Products With Trusted Quality</h2>
+
+  <div class="why-grid">
+    <div class="why-card">
+      <i class="fa-solid fa-leaf"></i>
+      <h3>Chemical Free</h3>
+      <p>Products grown without harmful pesticides.</p>
+    </div>
+
+    <div class="why-card">
+      <i class="fa-solid fa-truck-fast"></i>
+      <h3>Fast Delivery</h3>
+      <p>Safe packing and quick delivery to your home.</p>
+    </div>
+
+    <div class="why-card">
+      <i class="fa-solid fa-shield-heart"></i>
+      <h3>Quality Checked</h3>
+      <p>Every product is checked before packing.</p>
+    </div>
+
+    <div class="why-card">
+      <i class="fa-solid fa-hand-holding-heart"></i>
+      <h3>Farmer Support</h3>
+      <p>Your purchase supports local organic farmers.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-box">
+      <img src="logoo1_11zon.webp" class="footer-logo" alt="">
+      <p>Organic Farm provides fresh vegetables, fruits, grains and natural products.</p>
+
+      <div class="social">
+        <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fab fa-instagram"></i></a>
+        <a href="404.html"><i class="fab fa-youtube"></i></a>
+        <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="products.html">Products</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Products</h3>
+      <a href="#">Vegetables</a>
+      <a href="#">Fruits</a>
+      <a href="#">Organic Rice</a>
+      <a href="#">Farm Honey</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Hyderabad, Telangana</p>
+      <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+      <p><i class="fa-solid fa-envelope"></i> info@organicfarm.com</p>
+    </div>
+  </div>
+
+  <p class="copy">© 2026 Organic Farm | All Rights Reserved</p>
+</footer>
+
+<script src="products.js"></script>
+</body>
+</html>

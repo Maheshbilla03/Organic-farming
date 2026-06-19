@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organic Farm Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+  <aside class="sidebar" id="sidebar">
+    <h2><i class="fa-solid fa-leaf"></i>  Stackly Organic Farm</h2>
+    <a class="active"><i class="fa-solid fa-chart-line"></i> Dashboard</a>
+    <a><i class="fa-solid fa-box"></i> Products</a>
+    <a><i class="fa-solid fa-cart-shopping"></i> Orders</a>
+    <a><i class="fa-solid fa-truck"></i> Delivery</a>
+    <a><i class="fa-solid fa-users"></i> Customers</a>
+    <a><i class="fa-solid fa-gear"></i> Settings</a>
+    <a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <i class="fa-solid fa-bars menu" onclick="toggleMenu()"></i>
+      <div>
+        <h1>Welcome, Mahesh</h1>
+        <p>Organic farming management dashboard</p>
+      </div>
+      <div class="profile">M</div>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <i class="fa-solid fa-tractor"></i>
+        <h3>250+</h3>
+        <p>Farm Acres</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <h3>120+</h3>
+        <p>Fresh Products</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-users"></i>
+        <h3>8K+</h3>
+        <p>Customers</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-truck-fast"></i>
+        <h3>40+</h3>
+        <p>Delivery Cities</p>
+      </div>
+    </section>
+
+    <section class="content-grid">
+
+      <div class="box">
+        <h2>Monthly Sales</h2>
+        <div class="bar"><span style="width:90%">Vegetables 90%</span></div>
+        <div class="bar"><span style="width:75%">Fruits 75%</span></div>
+        <div class="bar"><span style="width:60%">Dairy 60%</span></div>
+        <div class="bar"><span style="width:45%">Grains 45%</span></div>
+      </div>
+
+      <div class="box">
+        <h2>Farm Status</h2>
+        <p><b>Soil Health:</b> Excellent</p>
+        <p><b>Water Level:</b> Good</p>
+        <p><b>Harvest:</b> In Progress</p>
+        <p><b>Weather:</b> Suitable</p>
+      </div>
+
+    </section>
+
+    <section class="table-box">
+      <h2>Recent Orders</h2>
+      <table>
+        <tr>
+          <th>Order ID</th>
+          <th>Customer</th>
+          <th>Product</th>
+          <th>Status</th>
+          <th>Amount</th>
+        </tr>
+        <tr>
+          <td>#OR101</td>
+          <td>Ravi</td>
+          <td>Organic Tomato</td>
+          <td><span class="success">Delivered</span></td>
+          <td>₹850</td>
+        </tr>
+        <tr>
+          <td>#OR102</td>
+          <td>Harini</td>
+          <td>Fresh Mango</td>
+          <td><span class="pending">Pending</span></td>
+          <td>₹1200</td>
+        </tr>
+        <tr>
+          <td>#OR103</td>
+          <td>Kalyan</td>
+          <td>Organic Rice</td>
+          <td><span class="process">Processing</span></td>
+          <td>₹2200</td>
+        </tr>
+      </table>
+    </section>
+
+  </main>
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

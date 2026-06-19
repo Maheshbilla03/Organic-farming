@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organic Farm Gallery</title>
+  <link rel="stylesheet" href="Blog.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">
+    <img src="logoo1_11zon.webp" alt="Organic Farm Logo">
+  </a>
+
+  <nav id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="Blog.html" class="active">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html" class="login-btn">Login</a>
+  </nav>
+
+  <div class="menu" onclick="toggleMenu()">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="dots"><span></span><span></span><span></span><span></span></div>
+
+  <div class="hero-content">
+    <h4><i class="fa-solid fa-images"></i> Farm Gallery</h4>
+    <h1>Explore Our <span>Organic World</span></h1>
+    <p>Fresh farms, green fields, natural crops and healthy harvest moments.</p>
+    <a href="#blog" class="btn">View Blog</a>
+  </div>
+</section>
+
+<section class="gallery-section" id="gallery">
+  <span class="small-title">Our Gallery</span>
+  <h2>Beautiful Organic Farming Moments</h2>
+  <p class="subtitle">Click category buttons and view farm images with animation.</p>
+
+  <div class="filter-buttons">
+    <button class="active" onclick="filterGallery('all', this)">All</button>
+    <button onclick="filterGallery('farm', this)">Farm</button>
+    <button onclick="filterGallery('vegetables', this)">Vegetables</button>
+    <button onclick="filterGallery('fruits', this)">Fruits</button>
+    <button onclick="filterGallery('soil', this)">Soil</button>
+  </div>
+
+  <div class="gallery-grid">
+    <div class="gallery-card farm">
+      <img src="Organic-Farming_11zon.webp" alt="">
+      <div class="overlay">
+        <h3>Green Organic Farm</h3>
+        <p>Fresh crops grown naturally.</p>
+        <button onclick="openLightbox(this)">View</button>
+      </div>
+    </div>
+
+    <div class="gallery-card vegetables">
+      <img src="veg1_11zon.webp" alt="">
+      <div class="overlay">
+        <h3>Fresh Vegetables</h3>
+        <p>Chemical-free healthy vegetables.</p>
+        <button onclick="openLightbox(this)">View</button>
+      </div>
+    </div>
+
+    <div class="gallery-card fruits">
+      <img src="fruit1_11zon.webp" alt="">
+      <div class="overlay">
+        <h3>Natural Fruits</h3>
+        <p>Seasonal fruits from farm.</p>
+        <button onclick="openLightbox(this)">View</button>
+      </div>
+    </div>
+
+    <div class="gallery-card soil">
+      <img src="soli1_11zon.webp" alt="">
+      <div class="overlay">
+        <h3>Healthy Soil</h3>
+        <p>Rich soil for strong crops.</p>
+        <button onclick="openLightbox(this)">View</button>
+      </div>
+    </div>
+
+    <div class="gallery-card farm">
+      <img src="f2_11zon.webp" alt="">
+      <div class="overlay">
+        <h3>Farm Life</h3>
+        <p>Nature-friendly farming work.</p>
+        <button onclick="openLightbox(this)">View</button>
+      </div>
+    </div>
+
+    <div class="gallery-card farm">
+      <img src="f2_11zon.webp" alt="">
+      <div class="overlay">
+        <h3>Eco Farming</h3>
+        <p>Sustainable farming techniques.</p>
+        <button onclick="openLightbox(this)">View</button>
+      </div>
+    </div>
+
+    <div class="gallery-card vegetables">
+      <img src="greens_11zon.webp" alt="">
+      <div class="overlay">
+        <h3>Leafy Greens</h3>
+        <p>Fresh spinach and leafy vegetables.</p>
+        <button onclick="openLightbox(this)">View</button>
+      </div>
+    </div>
+
+    <div class="gallery-card farm">
+      <img src="h1_11zon.webp" alt="">
+      <div class="overlay">
+        <h3>Fresh Harvest</h3>
+        <p>Daily harvesting from farms.</p>
+        <button onclick="openLightbox(this)">View</button>
+      </div>
+    </div>
+
+    <div class="gallery-card vegetables">
+      <img src="mixed-spices-_11zon.webp" alt="">
+      <div class="overlay">
+        <h3>Natural Spices</h3>
+        <p>Fresh aroma and organic taste.</p>
+        <button onclick="openLightbox(this)">View</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="video-section">
+  <div class="video-content">
+    <h2>Experience Natural Farming</h2>
+    <p>Our farms follow eco-friendly methods to grow healthy food.</p>
+    <a href="404.html" class="btn">Watch Farm Story</a>
+  </div>
+</section>
+
+<section class="stats">
+  <div>
+    <i class="fa-solid fa-seedling"></i>
+    <h3>250+</h3>
+    <p>Farm Acres</p>
+  </div>
+  <div>
+    <i class="fa-solid fa-carrot"></i>
+    <h3>120+</h3>
+    <p>Products</p>
+  </div>
+  <div>
+    <i class="fa-solid fa-users"></i>
+    <h3>8K+</h3>
+    <p>Customers</p>
+  </div>
+  <div>
+    <i class="fa-solid fa-truck"></i>
+    <h3>40+</h3>
+    <p>Cities</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-box">
+      <img src="logoo1_11zon.webp" class="footer-logo" alt="">
+      <p>Fresh organic products from natural farms to your home.</p>
+      <div class="social">
+        <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fab fa-instagram"></i></a>
+        <a href="404.html"><i class="fab fa-youtube"></i></a>
+        <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Gallery</h3>
+      <a href="#">Farm Images</a>
+      <a href="#">Vegetables</a>
+      <a href="#">Fruits</a>
+      <a href="#">Harvest</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Hyderabad, Telangana</p>
+      <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+      <p><i class="fa-solid fa-envelope"></i> info@organicfarm.com</p>
+    </div>
+  </div>
+
+  <p class="copy">© 2026 Organic Farm | All Rights Reserved</p>
+</footer>
+
+<div class="lightbox" id="lightbox">
+  <span onclick="closeLightbox()">&times;</span>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<script src="Blog.js"></script>
+</body>
+</html>

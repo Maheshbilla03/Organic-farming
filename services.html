@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organic Farm Services</title>
+  <link rel="stylesheet" href="services.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">
+    <img src="logoo1_11zon.webp" alt="Organic Farm">
+  </a>
+
+  <nav id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html" class="active">Services</a>
+    <a href="Products.html">Products</a>
+    <a href="Blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html" class="login-btn">Login</a>
+  </nav>
+
+  <div class="menu" onclick="toggleMenu()">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h4><i class="fa-solid fa-seedling"></i> Our Organic Services</h4>
+    <h1>Fresh Farming Services For <span>Healthy Living</span></h1>
+    <p>
+      We provide organic cultivation, soil testing, fresh delivery,
+      farm training and natural product supply with trusted quality.
+    </p>
+    <a href="#services" class="btn">View Services</a>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <span class="small-title">What We Do</span>
+  <h2>Our Best Organic Services</h2>
+  <p class="subtitle">Natural farming solutions for farmers, families and healthy food lovers.</p>
+
+  <div class="grid">
+    <div class="card">
+      <img src="organic-farming-benefits blog_11zon.webp" alt="">
+      <h3>Organic Cultivation</h3>
+      <p>We grow crops using compost, organic manure and natural farming methods.</p>
+    </div>
+
+    <div class="card">
+      <img src="soli1_11zon.webp" alt="">
+      <h3>Soil Testing</h3>
+      <p>We check soil quality and suggest natural methods to improve crop growth.</p>
+    </div>
+
+    <div class="card">
+      <img src="veg1_11zon.webp" alt="">
+      <h3>Vegetable Supply</h3>
+      <p>Fresh vegetables are harvested daily and delivered safely to customers.</p>
+    </div>
+
+    <div class="card">
+      <img src="fruit1_11zon.webp" alt="">
+      <h3>Fruit Farming</h3>
+      <p>Seasonal fruits are grown naturally without harmful chemical sprays.</p>
+    </div>
+
+    <div class="card">
+      <img src="f2_11zon.webp" alt="">
+      <h3>Farm Training</h3>
+      <p>We guide farmers about organic farming, composting and crop care.</p>
+    </div>
+
+    <div class="card">
+      <img src="h1_11zon.webp" alt="">
+      <h3>Home Delivery</h3>
+      <p>Fresh farm products are packed cleanly and delivered to your doorstep.</p>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <span class="small-title">Why Choose Us</span>
+  <h2>Safe, Fresh And Chemical-Free</h2>
+
+  <div class="why-grid">
+    <div class="why-box">
+      <i class="fa-solid fa-leaf"></i>
+      <h3>100% Organic</h3>
+      <p>No harmful pesticides or artificial chemicals.</p>
+    </div>
+
+    <div class="why-box">
+      <i class="fa-solid fa-truck-fast"></i>
+      <h3>Fast Delivery</h3>
+      <p>Freshly packed products delivered quickly.</p>
+    </div>
+
+    <div class="why-box">
+      <i class="fa-solid fa-shield-heart"></i>
+      <h3>Quality Checked</h3>
+      <p>Every product is checked before delivery.</p>
+    </div>
+
+    <div class="why-box">
+      <i class="fa-solid fa-earth-asia"></i>
+      <h3>Eco Friendly</h3>
+      <p>Our process protects soil, water and nature.</p>
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <span class="small-title">Work Process</span>
+  <h2>How Our Service Works</h2>
+
+  <div class="process-grid">
+    <div class="step">
+      <h3>01</h3>
+      <h4>Choose Service</h4>
+      <p>Select farming, products, delivery or soil support service.</p>
+    </div>
+
+    <div class="step">
+      <h3>02</h3>
+      <h4>Contact Team</h4>
+      <p>Our team will understand your requirement and guide you.</p>
+    </div>
+
+    <div class="step">
+      <h3>03</h3>
+      <h4>Quality Work</h4>
+      <p>We provide natural, clean and trusted organic solutions.</p>
+    </div>
+
+    <div class="step">
+      <h3>04</h3>
+      <h4>Fresh Delivery</h4>
+      <p>Products are packed safely and delivered on time.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pricing">
+  <span class="small-title">Service Plans</span>
+  <h2>Affordable Organic Plans</h2>
+
+  <div class="grid">
+    <div class="price-card">
+      <h3>Basic</h3>
+      <h2>₹499</h2>
+      <p>Vegetable basket</p>
+      <p>Fresh weekly delivery</p>
+      <p>Quality checked items</p>
+      <button onclick="selectPlan('Basic')">Choose Plan</button>
+    </div>
+
+    <div class="price-card active-price">
+      <h3>Standard</h3>
+      <h2>₹999</h2>
+      <p>Vegetables + fruits</p>
+      <p>2 deliveries per week</p>
+      <p>Priority support</p>
+      <button onclick="selectPlan('Standard')">Choose Plan</button>
+    </div>
+
+    <div class="price-card">
+      <h3>Premium</h3>
+      <h2>₹1999</h2>
+      <p>Vegetables, fruits, rice</p>
+      <p>Weekly full family pack</p>
+      <p>Free delivery</p>
+      <button onclick="selectPlan('Premium')">Choose Plan</button>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <span class="small-title">FAQ</span>
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-box">
+    <div class="faq-item">
+      <h3 onclick="toggleFaq(this)">Are your products chemical-free? <i class="fa-solid fa-plus"></i></h3>
+      <p>Yes, our products are grown using organic and natural farming methods.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3 onclick="toggleFaq(this)">Do you provide home delivery? <i class="fa-solid fa-plus"></i></h3>
+      <p>Yes, we provide fresh product delivery to selected cities.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3 onclick="toggleFaq(this)">Can farmers get training? <i class="fa-solid fa-plus"></i></h3>
+      <p>Yes, we provide basic guidance for organic farming and soil care.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Need Fresh Organic Products?</h2>
+  <p>Contact us today and get farm-fresh products at your doorstep.</p>
+  <a href="login.html" class="btn">Login To Order</a>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-box">
+      <img src="logoo1_11zon.webp" class="footer-logo" alt="">
+      <p>Organic Farm provides fresh, healthy and natural products using eco-friendly farming methods.</p>
+      <div class="social">
+        <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fab fa-instagram"></i></a>
+        <a href="404.html"><i class="fab fa-youtube"></i></a>
+        <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="login.html">Login</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Services</h3>
+      <a href="#">Organic Cultivation</a>
+      <a href="#">Soil Testing</a>
+      <a href="#">Farm Training</a>
+      <a href="#">Home Delivery</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Hyderabad, Telangana</p>
+      <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+      <p><i class="fa-solid fa-envelope"></i> info@organicfarm.com</p>
+    </div>
+  </div>
+
+  <p class="copy">© 2026 Organic Farm | All Rights Reserved</p>
+</footer>
+
+<script src="services.js"></script>
+</body>
+</html>

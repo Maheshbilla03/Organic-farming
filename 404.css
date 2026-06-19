@@ -1,0 +1,152 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:
+    linear-gradient(rgba(0,50,20,.78), rgba(0,50,20,.88)),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80");
+  background-size:cover;
+  background-position:center;
+  overflow:hidden;
+}
+
+.error-page{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.error-card{
+  width:100%;
+  max-width:620px;
+  background:rgba(255,255,255,.94);
+  border-left:8px solid #4c9f16;
+  border-radius:18px;
+  padding:45px 35px;
+  text-align:center;
+  color:#003d1f;
+  box-shadow:0 18px 45px rgba(0,0,0,.35);
+  animation:fadeUp .9s ease;
+}
+
+/* normal logo - no circle */
+.logo{
+  width:170px;
+  height:auto;
+  object-fit:contain;
+  background:transparent;
+  padding:0;
+  border-radius:0;
+  margin-bottom:20px;
+}
+
+.error-card h1{
+  font-size:115px;
+  line-height:1;
+  color:#4c9f16;
+  font-weight:900;
+  letter-spacing:4px;
+}
+
+.error-card h2{
+  font-size:32px;
+  margin:12px 0;
+  color:#003d1f;
+}
+
+.error-card p{
+  font-size:17px;
+  line-height:1.7;
+  color:#35523b;
+  margin-bottom:30px;
+}
+
+.buttons{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  background:#4c9f16;
+  color:#fff;
+  padding:13px 26px;
+  border-radius:8px;
+  text-decoration:none;
+  border:2px solid #4c9f16;
+  cursor:pointer;
+  font-size:15px;
+  font-weight:700;
+  transition:.3s;
+}
+
+.btn:hover{
+  background:#003d1f;
+  border-color:#003d1f;
+}
+
+.btn-light{
+  background:transparent;
+  color:#003d1f;
+  border:2px solid #003d1f;
+}
+
+.btn-light:hover{
+  background:#003d1f;
+  color:#fff;
+}
+
+/* leaves removed */
+.leaf{
+  display:none;
+}
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(35px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@media(max-width:600px){
+  .error-card{
+    padding:35px 22px;
+    border-left:5px solid #4c9f16;
+  }
+
+  .logo{
+    width:130px;
+  }
+
+  .error-card h1{
+    font-size:82px;
+  }
+
+  .error-card h2{
+    font-size:24px;
+  }
+
+  .error-card p{
+    font-size:15px;
+  }
+
+  .btn{
+    width:100%;
+    justify-content:center;
+  }
+}

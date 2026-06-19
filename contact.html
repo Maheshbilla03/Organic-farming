@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organic Farm Contact</title>
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">
+    <img src="logoo1_11zon.webp" alt="Organic Farm Logo">
+  </a>
+
+  <nav id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="Blog.html">Blog</a>
+    <a href="contact.html" class="active">Contact</a>
+    <a href="login.html" class="login-btn">Login</a>
+  </nav>
+
+  <div class="menu" onclick="toggleMenu()">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h4><i class="fa-solid fa-phone"></i> Contact Us</h4>
+    <h1>Get Fresh Organic Products <span>At Your Home</span></h1>
+    <p>Contact our team for organic vegetables, fruits, grains, honey and farm support services.</p>
+    <a href="#contact" class="btn">Send Message</a>
+  </div>
+</section>
+
+<section class="contact-info">
+  <div class="info-card">
+    <i class="fa-solid fa-location-dot"></i>
+    <h3>Our Location</h3>
+    <p>Hyderabad, Telangana, India</p>
+  </div>
+
+  <div class="info-card">
+    <i class="fa-solid fa-phone-volume"></i>
+    <h3>Phone Number</h3>
+    <p>+91 98765 43210</p>
+  </div>
+
+  <div class="info-card">
+    <i class="fa-solid fa-envelope"></i>
+    <h3>Email Address</h3>
+    <p>info@organicfarm.com</p>
+  </div>
+
+  <div class="info-card">
+    <i class="fa-solid fa-clock"></i>
+    <h3>Working Hours</h3>
+    <p>Mon - Sat : 8 AM - 7 PM</p>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="contact-left">
+    <span class="small-title">Send Message</span>
+    <h2>Have Any Questions?</h2>
+    <p>
+      Fill the form and our team will contact you soon. You can ask about
+      product orders, delivery, organic farming services or farm training.
+    </p>
+
+    <div class="contact-points">
+      <p><i class="fa-solid fa-check"></i> Fresh organic product orders</p>
+      <p><i class="fa-solid fa-check"></i> Farm service support</p>
+      <p><i class="fa-solid fa-check"></i> Quick delivery updates</p>
+      <p><i class="fa-solid fa-check"></i> Customer care assistance</p>
+    </div>
+  </div>
+
+  <form class="contact-form" onsubmit="sendMessage(event)">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+
+    <select id="service" required>
+      <option value="">Select Service</option>
+      <option>Organic Products</option>
+      <option>Home Delivery</option>
+      <option>Soil Testing</option>
+      <option>Farm Training</option>
+      <option>Customer Support</option>
+    </select>
+
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Submit Message</button>
+  </form>
+</section>
+
+<section class="map-section">
+  <div class="map-box">
+    <h2>Visit Our Organic Farm</h2>
+    <p>We are available for farm visits, product pickup and customer support.</p>
+    <iframe
+      src="https://www.google.com/maps?q=Hyderabad%20Telangana&output=embed"
+      loading="lazy">
+    </iframe>
+  </div>
+</section>
+
+<section class="faq">
+  <span class="small-title">FAQ</span>
+  <h2>Contact Questions</h2>
+
+  <div class="faq-box">
+    <div class="faq-item">
+      <h3 onclick="toggleFaq(this)">Do you provide home delivery? <i class="fa-solid fa-plus"></i></h3>
+      <p>Yes, we provide fresh organic product delivery in selected locations.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3 onclick="toggleFaq(this)">Can I order products online? <i class="fa-solid fa-plus"></i></h3>
+      <p>Yes, you can contact us through this page and our team will help you order.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3 onclick="toggleFaq(this)">Do you support organic farmers? <i class="fa-solid fa-plus"></i></h3>
+      <p>Yes, we provide soil guidance, organic farming tips and farm training.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-box">
+      <img src="logoo1_11zon.webp" class="footer-logo" alt="">
+      <p>Organic Farm provides fresh, healthy and natural food from farms to your home.</p>
+
+      <div class="social">
+        <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fab fa-instagram"></i></a>
+        <a href="404.html"><i class="fab fa-youtube"></i></a>
+        <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="Blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Products</h3>
+      <a href="404.html">Organic Vegetables</a>
+      <a href="404.html">Fresh Fruits</a>
+      <a href="404.html">Organic Rice</a>
+      <a href="404.html">Farm Honey</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact Info</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Hyderabad, Telangana</p>
+      <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+      <p><i class="fa-solid fa-envelope"></i> info@organicfarm.com</p>
+    </div>
+  </div>
+
+  <p class="copy">© 2026 Organic Farm | All Rights Reserved</p>
+</footer>
+
+<script src="contact.js"></script>
+</body>
+</html>
